@@ -72,7 +72,7 @@ fn fetch_worlds() -> Result<Vec<World>> {
 
     let body = match client
         .get(WORLDS_URL)
-        .header(USER_AGENT, "Reinze.com")
+        .header(USER_AGENT, "Reinze/1.0")
         .send()
     {
         Ok(resp) => resp.text().context("failed to read worlds response body")?,

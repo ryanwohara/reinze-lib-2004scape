@@ -449,7 +449,7 @@ pub fn fetch_hiscores_raw(rsn: &str) -> Result<String> {
             "https://2004.lostcity.rs/api/hiscores/player/{}",
             rsn
         ))
-        .header(USER_AGENT, "Reinze.com")
+        .header(USER_AGENT, "Reinze/1.0")
         .send()
     {
         Ok(resp) => resp,
